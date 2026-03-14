@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python .claude/skills/plot-candles/scripts/plot_candles.py AAPL)",
+      "Bash(python scripts/plot_candles.py AAPL)",
+      "Bash(python -c \"import os; f = r''c:\\\\Users\\\\asus-\\\\Documents\\\\vs\\\\invest\\\\.claude\\\\skills\\\\plot-candles\\\\scripts\\\\plot_candles.py''; print\\(os.path.dirname\\(os.path.dirname\\(os.path.dirname\\(os.path.dirname\\(os.path.abspath\\(f\\)\\)\\)\\)\\)\\)\")",
+      "Bash(python scripts/tech_analysis.py \"CNQ\")",
+      "Bash(python -c \":*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\asus-\\Documents\\vs\\invest\\.claude\\skills",
+      "c:\\Users\\asus-\\Documents\\vs\\invest\\.claude\\skills\\get-finance-data",
+      "c:\\Users\\asus-\\Documents\\vs\\invest\\.claude\\skills\\plot-candles",
+      "C:\\Users\\asus-\\Documents\\vs\\invest\\.claude\\skills\\tech-analysis"
+    ]
+  }
+}
